@@ -80,15 +80,15 @@ nav:
       - Filters: building/filters.md
       - Lookups: building/lookups.md
 
-  - Command-Line Interface:
+  - Djangospice CLI:
       - Overview: cli/index.md
       - Project Generation: cli/projects.md
       - Application Generation: cli/apps.md
       - Generators: cli/generators.md
       - Plugin Commands: cli/plugins.md
 
-  - Frontend:
-      - Overview: frontend/index.md
+  - Client Side:
+      - Frontend: frontend/index.md
       - SpiceJS: frontend/spicejs.md
       - Components: frontend/components.md
       - Elements: frontend/elements.md
