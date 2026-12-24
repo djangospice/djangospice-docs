@@ -61,8 +61,6 @@ The event envelope is a recommended application convention. The lower-level mess
 
 ---
 
-This section describes how Django applications publish realtime messages and how developers create custom WebSocket consumers.
-
 ## Sending Messages from Django
 
 Use the `Broadcast` service for server-side realtime messaging.
