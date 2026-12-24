@@ -1,0 +1,32 @@
+
+/* Navigation section headings */
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--md-default-fg-color);
+    letter-spacing: 0.02em;
+    margin-top: 0.35rem;
+}
+
+/* Main navigation links */
+.md-nav--primary .md-nav__link {
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+/* Hover effect */
+.md-nav--primary .md-nav__link:hover {
+    color: var(--md-accent-fg-color);
+    font-weight: 700;
+}
+
+/* Active navigation link */
+.md-nav--primary .md-nav__link--active {
+    font-weight: 800;
+    color: var(--md-accent-fg-color);
+}
+
+/* Navigation section spacing */
+.md-nav--primary .md-nav__item--section {
+    margin-bottom: 0.3rem;
+}

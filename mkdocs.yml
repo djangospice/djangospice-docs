@@ -1,0 +1,110 @@
+
+site_name: Djangospice
+site_url: https://docs.djangospice.dev/
+site_description: Official documentation for the Djangospice Framework.
+
+repo_url: https://github.com/djangospice/djangospice
+repo_name: djangospice/djangospice
+
+theme:
+  name: material
+  features:
+    - navigation.footer
+    - navigation.top
+    - content.code.copy
+    - content.code.select
+    - content.code.annotate
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+
+  - pymdownx.inlinehilite
+
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+  - pymdownx.tabbed:
+      alternate_style: true
+
+  - pymdownx.snippets
+  - pymdownx.details
+
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+
+nav:
+  - Introduction: index.md
+
+  - Getting Started:
+      - Installation: getting-started/installation.md
+      - Create Your Project: getting-started/create-project.md
+      - Project Structure: getting-started/project-structure.md
+      - Configuration: getting-started/configuration.md
+      - Application Structure: getting-started/application-structure.md
+
+  - Core Concepts:
+      - Authentication: concepts/authentication.md
+      - Models: concepts/models.md
+      - Mails: concepts/mails.md
+      - Events: concepts/events.md
+      - Queues: concepts/queues.md
+      - Scheduling: concepts/scheduling.md
+      - Notifications: concepts/notifications.md
+      - Responses: concepts/responses.md
+      - Widgets: concepts/widgets.md
+      - Components: concepts/components.md
+      - Exports and Imports: concepts/exports-imports.md
+      - Realtime Communication: concepts/realtime.md
+      - APIs: concepts/api.md
+
+  - Building Applications:
+      - Views: building/views.md
+      - Forms: building/forms.md
+      - Tables: building/tables.md
+      - Filters: building/filters.md
+      - Lookups: building/lookups.md
+
+  - Command-Line Interface:
+      - Overview: cli/index.md
+      - Project Generation: cli/projects.md
+      - Application Generation: cli/apps.md
+      - Generators: cli/generators.md
+      - Plugin Commands: cli/plugins.md
+
+  - Frontend:
+      - Overview: frontend/index.md
+      - SpiceJS: frontend/spicejs.md
+      - Components: frontend/components.md
+      - Elements: frontend/elements.md
+      - Navigation: frontend/navigation.md
+      - Sockets: frontend/sockets.md
+      - Assets: frontend/assets.md
+
+  - Plugins:
+      - Overview: plugins/index.md
+      - Creating Plugins: plugins/creating.md
+      - Installing Plugins: plugins/installing.md
+      - Managing Plugins: plugins/managing.md
+      - Publishing Plugins: plugins/publishing.md
+
+  - Deployment:
+      - Overview: deployment/index.md
+      - Production Configuration: deployment/production.md
+      - Services: deployment/services.md
+      - Deployment Scripts: deployment/scripts.md
