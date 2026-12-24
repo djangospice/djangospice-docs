@@ -467,8 +467,6 @@ Subscriptions allow applications to implement dynamic communication scenarios, s
 
 The subscription destination must correspond to the destination used by the server when publishing messages.
 
-**API limitation:** `subscribe()` and `unsubscribe()` currently accept resolved destination names. The public `Broadcast.group()` and `Broadcast.channel()` methods accept logical names. A public logical-name subscription helper would make these APIs easier to use together without requiring application developers to access internal destination-generation utilities.
-
 ## Sending Messages from a Consumer
 
 Use `send_data()` to send data to the currently connected client.
@@ -525,25 +523,6 @@ def notify_user(notification):
             "message": notification.message,
         },
         user=notification.user
-    )
-```
-
-### Admissions module
-
-```python
-from djangospice.socket import Broadcast
-
-
-def application_submitted(application):
-    Broadcast.event(
-        event="application.submitted",
-        data={
-            "application_id": str(application.pk),
-            "reference": application.reference,
-            "status": application.status,
-        },
-        user=application.applicant,
-        group="admissions"
     )
 ```
 
